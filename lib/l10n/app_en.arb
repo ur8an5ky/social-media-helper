@@ -1,0 +1,14 @@
+{
+  "@@locale": "en",
+  "appTitle": "Social Media Helper",
+  "chooseMode": "Choose mode",
+  "modePreview": "Preview",
+  "modeSquad": "Squad",
+  "modeGoal": "Goal",
+  "modeScore": "Score",
+  "navMenu": "Menu",
+  "navConfiguration": "Configuration",
+  "navSettings": "Settings",
+  "settingsLanguage": "Language",
+  "settingsTheme": "Theme"
+}

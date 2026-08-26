@@ -1,0 +1,14 @@
+{
+  "@@locale": "pl",
+  "appTitle": "Social Media Helper",
+  "chooseMode": "Wybierz tryb",
+  "modePreview": "Zapowiedź",
+  "modeSquad": "Skład",
+  "modeGoal": "Gol",
+  "modeScore": "Wynik",
+  "navMenu": "Menu",
+  "navConfiguration": "Konfiguracja",
+  "navSettings": "Ustawienia",
+  "settingsLanguage": "Język",
+  "settingsTheme": "Motyw"
+}
